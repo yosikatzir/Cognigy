@@ -1,0 +1,28 @@
+{
+  "backup": {
+    "snapshot": {
+      "_id": "6a1327f32f0df5e8e1df786f",
+      "description": "Automated backup before upload: hebrew-banking-full-flow-upload",
+      "name": "pre-upload-hebrew-banking-full-flow-upload-20260524T163143Z",
+      "hash": "98712332e37badf9f416c45e6e47ef13d3892b32",
+      "createdAt": 1779640308,
+      "createdBy": "6a0c4bafae29f677e5a4959f",
+      "isPackaged": false
+    },
+    "zip_path": "/Users/yosikatzir/devtop/dev/cognigy/snapshots/pre-upload-hebrew-banking-full-flow-upload-20260524T163143Z.zip",
+    "metadata_path": "/Users/yosikatzir/devtop/dev/cognigy/snapshots/pre-upload-hebrew-banking-full-flow-upload-20260524T163143Z.json"
+  },
+  "flow": {
+    "name": "Hebrew Mock Banking Demo - Full Flow",
+    "_id": "6a1327fbcebee1630c5901cf",
+    "referenceId": "8d901a0e-7fd3-42ab-b47e-6cbd9ea0babc"
+  },
+  "endpoint": {
+    "name": "Hebrew_Banking_Demo_Full_Flow",
+    "_id": "6a1328242f0df5e8e1df820c",
+    "URLToken": "0530b33a042064ac7da4094a2ba9eeb72f95342c59395276f19d4b290a756e1c",
+    "flowId": "8d901a0e-7fd3-42ab-b47e-6cbd9ea0babc"
+  },
+  "webchatUrl": "https://webchat-trial.cognigy.ai/v3/0530b33a042064ac7da4094a2ba9eeb72f95342c59395276f19d4b290a756e1c",
+  "note": "Built-out visual Flow with separate Code, If, Say, Question, Go To, and handler nodes."
+}

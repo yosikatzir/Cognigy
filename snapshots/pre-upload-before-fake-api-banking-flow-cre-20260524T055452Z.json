@@ -1,0 +1,13 @@
+{
+  "label": "before-fake-api-banking-flow-create",
+  "snapshot": {
+    "_id": "6a1292ad3c4482280954eb16",
+    "description": "Automated backup before upload: before-fake-api-banking-flow-create",
+    "name": "pre-upload-before-fake-api-banking-flow-cre-20260524T055452Z",
+    "hash": "07d131e4205cf74e4da0ee2e6db2f5fe58ec10a2",
+    "createdAt": 1779602094,
+    "createdBy": "6a0c4bafae29f677e5a4959f",
+    "isPackaged": false
+  },
+  "downloadedFile": "/Users/yosikatzir/devtop/dev/cognigy/snapshots/pre-upload-before-fake-api-banking-flow-cre-20260524T055452Z.zip"
+}

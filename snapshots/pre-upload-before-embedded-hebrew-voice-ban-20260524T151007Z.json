@@ -1,0 +1,13 @@
+{
+  "label": "before-embedded-hebrew-voice-banking-flow-create",
+  "snapshot": {
+    "_id": "6a1314d4cebee1630c589129",
+    "description": "Automated backup before upload: before-embedded-hebrew-voice-banking-flow-create",
+    "name": "pre-upload-before-embedded-hebrew-voice-ban-20260524T151007Z",
+    "hash": "21debe0d0315c231b33bc2e0cc6ae5ee36e2797b",
+    "createdAt": 1779635414,
+    "createdBy": "6a0c4bafae29f677e5a4959f",
+    "isPackaged": false
+  },
+  "downloadedFile": "/Users/yosikatzir/devtop/dev/cognigy/snapshots/pre-upload-before-embedded-hebrew-voice-ban-20260524T151007Z.zip"
+}

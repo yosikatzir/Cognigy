@@ -1,0 +1,13 @@
+{
+  "label": "restore-pre-upload-fix-intl-node-runtime-20260520T134243Z",
+  "snapshot": {
+    "_id": "6a131aba3c4482280957bb2b",
+    "description": "Automated backup before upload: restore-pre-upload-fix-intl-node-runtime-20260520T134243Z",
+    "name": "pre-upload-restore-pre-upload-fix-intl-node-20260524T153517Z",
+    "hash": "5f74625ddb7d61cc2d7cc27ffc14022185e20350",
+    "createdAt": 1779636924,
+    "createdBy": "6a0c4bafae29f677e5a4959f",
+    "isPackaged": false
+  },
+  "downloadedFile": "/Users/yosikatzir/devtop/dev/cognigy/snapshots/pre-upload-restore-pre-upload-fix-intl-node-20260524T153517Z.zip"
+}

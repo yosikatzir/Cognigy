@@ -1,0 +1,13 @@
+{
+  "label": "fix-intl-node-runtime",
+  "snapshot": {
+    "_id": "6a0dba533c4482280933a7b4",
+    "description": "Automated backup before upload: fix-intl-node-runtime",
+    "name": "pre-upload-fix-intl-node-runtime-20260520T134243Z",
+    "hash": "24ebedf8f126d3c1ccfe3dce66915b47f91fba20",
+    "createdAt": 1779284564,
+    "createdBy": "6a0c4bafae29f677e5a4959f",
+    "isPackaged": false
+  },
+  "downloadedFile": "/Users/yosikatzir/devtop/dev/cognigy/snapshots/pre-upload-fix-intl-node-runtime-20260520T134243Z.zip"
+}

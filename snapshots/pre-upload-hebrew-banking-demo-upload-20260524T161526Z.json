@@ -1,0 +1,13 @@
+{
+  "label": "hebrew-banking-demo-upload",
+  "snapshot": {
+    "_id": "6a13241fcebee1630c58e4ba",
+    "description": "Automated backup before upload: hebrew-banking-demo-upload",
+    "name": "pre-upload-hebrew-banking-demo-upload-20260524T161526Z",
+    "hash": "1f54c991119161e758cdf4028401e3452a2e7490",
+    "createdAt": 1779639328,
+    "createdBy": "6a0c4bafae29f677e5a4959f",
+    "isPackaged": false
+  },
+  "downloadedFile": "/Users/yosikatzir/devtop/dev/cognigy/snapshots/pre-upload-hebrew-banking-demo-upload-20260524T161526Z.zip"
+}

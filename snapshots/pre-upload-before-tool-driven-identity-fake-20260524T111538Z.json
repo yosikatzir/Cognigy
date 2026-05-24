@@ -1,0 +1,13 @@
+{
+  "label": "before-tool-driven-identity-fake-api-banking-flow-create",
+  "snapshot": {
+    "_id": "6a12ddde2f0df5e8e1dde63d",
+    "description": "Automated backup before upload: before-tool-driven-identity-fake-api-banking-flow-create",
+    "name": "pre-upload-before-tool-driven-identity-fake-20260524T111538Z",
+    "hash": "175cc271a3f004423c65312d1d2680dc1fcfe755",
+    "createdAt": 1779621344,
+    "createdBy": "6a0c4bafae29f677e5a4959f",
+    "isPackaged": false
+  },
+  "downloadedFile": "/Users/yosikatzir/devtop/dev/cognigy/snapshots/pre-upload-before-tool-driven-identity-fake-20260524T111538Z.zip"
+}

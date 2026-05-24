@@ -1,0 +1,33 @@
+{
+  "uploadedAt": "20260524T161736Z",
+  "backup": {
+    "snapshot": {
+      "_id": "6a1324992f0df5e8e1df6394",
+      "description": "Automated backup before upload: hebrew-banking-demo-upload",
+      "name": "pre-upload-hebrew-banking-demo-upload-20260524T161724Z",
+      "hash": "98712332e37badf9f416c45e6e47ef13d3892b32",
+      "createdAt": 1779639449,
+      "createdBy": "6a0c4bafae29f677e5a4959f",
+      "isPackaged": false
+    },
+    "zip_path": "/Users/yosikatzir/devtop/dev/cognigy/snapshots/pre-upload-hebrew-banking-demo-upload-20260524T161724Z.zip",
+    "metadata_path": "/Users/yosikatzir/devtop/dev/cognigy/snapshots/pre-upload-hebrew-banking-demo-upload-20260524T161724Z.json"
+  },
+  "flow": {
+    "name": "Hebrew Mock Banking Demo",
+    "_id": "6a1324403c4482280957f0ef",
+    "referenceId": "284ad5dc-5c06-49b0-a0ee-db25f61c51a8"
+  },
+  "runtimeNode": {
+    "label": "Bank Demo Runtime",
+    "_id": "6a1324432f0df5e8e1df627f",
+    "referenceId": "d2332324-d126-4d1d-96c7-e77ffa6a0b5c"
+  },
+  "endpoint": {
+    "name": "Hebrew_Banking_Demo",
+    "_id": "6a1324a02f0df5e8e1df6a5d",
+    "URLToken": "beed967f9d477e8ee0c7d72a916b3c4446f85d50f4b569d5581121473c393fd7",
+    "flowId": "284ad5dc-5c06-49b0-a0ee-db25f61c51a8"
+  },
+  "webchatUrl": "https://webchat-trial.cognigy.ai/v3/beed967f9d477e8ee0c7d72a916b3c4446f85d50f4b569d5581121473c393fd7"
+}

@@ -1,0 +1,13 @@
+{
+  "label": "before-fix-embedded-hebrew-js-helpers",
+  "snapshot": {
+    "_id": "6a131664cebee1630c58a596",
+    "description": "Automated backup before upload: before-fix-embedded-hebrew-js-helpers",
+    "name": "pre-upload-before-fix-embedded-hebrew-js-he-20260524T151647Z",
+    "hash": "135add3f03b9bce35db5d40b5f8038181ef5a7f5",
+    "createdAt": 1779635814,
+    "createdBy": "6a0c4bafae29f677e5a4959f",
+    "isPackaged": false
+  },
+  "downloadedFile": "/Users/yosikatzir/devtop/dev/cognigy/snapshots/pre-upload-before-fix-embedded-hebrew-js-he-20260524T151647Z.zip"
+}

@@ -1,0 +1,13 @@
+{
+  "label": "fix-lookup-response-unwrapping",
+  "snapshot": {
+    "_id": "6a12a9a4cebee1630c56509a",
+    "description": "Automated backup before upload: fix-lookup-response-unwrapping",
+    "name": "pre-upload-fix-lookup-response-unwrapping-20260524T073251Z",
+    "hash": "c3fa994fb498a76555deb6469005d853675bc9a0",
+    "createdAt": 1779607973,
+    "createdBy": "6a0c4bafae29f677e5a4959f",
+    "isPackaged": false
+  },
+  "downloadedFile": "/Users/yosikatzir/devtop/dev/cognigy/snapshots/pre-upload-fix-lookup-response-unwrapping-20260524T073251Z.zip"
+}

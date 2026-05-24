@@ -1,0 +1,90 @@
+{
+  "name": "Hebrew Mock Banking Demo",
+  "locale": "he-IL",
+  "description": "Self-contained Cognigy.AI mock banking demo for Hebrew text and voice channels.",
+  "sourceDataset": "/Users/yosikatzir/Downloads/locals.tf",
+  "runtimeCodeFile": "cognigy-code-node.js",
+  "stateRoot": "context.bankDemo",
+  "nodes": [
+    {
+      "id": "start",
+      "type": "Start",
+      "name": "Start",
+      "next": "bank-demo-runtime"
+    },
+    {
+      "id": "bank-demo-runtime",
+      "type": "Code",
+      "name": "Bank Demo Runtime",
+      "codeFile": "cognigy-code-node.js",
+      "next": "response"
+    },
+    {
+      "id": "response",
+      "type": "Say",
+      "name": "Say Runtime Response",
+      "text": "{{context.bankDemo.lastResponse}}",
+      "next": null
+    },
+    {
+      "id": "ask-customer-id",
+      "type": "Question",
+      "name": "Ask Customer ID",
+      "text": "מה מספר תעודת הזהות שלך?",
+      "state": "wait_customer_id",
+      "next": "bank-demo-runtime"
+    },
+    {
+      "id": "ask-passkey",
+      "type": "Question",
+      "name": "Ask Passkey",
+      "text": "מה הקוד האישי שלך?",
+      "state": "wait_passkey",
+      "next": "bank-demo-runtime"
+    },
+    {
+      "id": "account-selection",
+      "type": "Question",
+      "name": "Account Selection",
+      "text": "{{context.bankDemo.lastResponse}}",
+      "state": "account_selection",
+      "next": "bank-demo-runtime"
+    },
+    {
+      "id": "product-selection",
+      "type": "Question",
+      "name": "Product Selection",
+      "text": "{{context.bankDemo.lastResponse}}",
+      "state": "product_selection",
+      "next": "bank-demo-runtime"
+    },
+    {
+      "id": "confirmation",
+      "type": "Question",
+      "name": "Confirmation",
+      "text": "{{context.bankDemo.lastResponse}}",
+      "state": "confirmation",
+      "next": "bank-demo-runtime"
+    }
+  ],
+  "deepLinkFormat": {
+    "web": "https://mock.leumi.test/app/{action}?customerId={customerId}&accountId={accountId}&product={productType}",
+    "mobile": "leumi-demo://{action}?accountId={accountId}&product={productType}"
+  },
+  "supportedProducts": [
+    "investments",
+    "savings",
+    "checking",
+    "mortgage",
+    "foreign_currency",
+    "credit_card"
+  ],
+  "testCustomers": {
+    "036255388": "1234",
+    "200000008": "ALICE-4821",
+    "200000016": "BEN-7719",
+    "200000024": "CARLA-6195",
+    "200000032": "DAVID-3084",
+    "200000040": "EMMA-9442"
+  }
+}
