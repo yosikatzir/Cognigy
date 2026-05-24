@@ -1,0 +1,11 @@
+{
+  "resourceType": "endpoint",
+  "resourceId": "69b00358d34978ff46ef2da3",
+  "resourceName": "Leumi_POV",
+  "packageId": "6a12a6ddea6657c295f23a4e",
+  "packageName": "endpoint-leumi-pov-20260524T072056Z",
+  "rootResourceIds": [
+    "69b00358d34978ff46ef2da3"
+  ],
+  "sourceProjectId": "69affb4a28a587b18e62fc79"
+}

@@ -1,0 +1,11 @@
+{
+  "resourceType": "ai-agent",
+  "resourceId": "69b001e028a587b18e635547",
+  "resourceName": "Penny - Banking AI Agent",
+  "packageId": "6a12b204e6670f3bc48bbbb2",
+  "packageName": "ai-agent-penny-banking-ai-agent-20260524T080831Z",
+  "rootResourceIds": [
+    "69b001e028a587b18e635547"
+  ],
+  "sourceProjectId": "69affb4a28a587b18e62fc79"
+}

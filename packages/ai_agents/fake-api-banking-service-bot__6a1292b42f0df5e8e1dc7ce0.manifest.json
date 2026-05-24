@@ -1,0 +1,11 @@
+{
+  "resourceType": "ai-agent",
+  "resourceId": "6a1292b42f0df5e8e1dc7ce0",
+  "resourceName": "Fake API Banking Service Bot",
+  "packageId": "6a12b1eef0175a7fd387cf2d",
+  "packageName": "ai-agent-fake-api-banking-service-bot-20260524T080809Z",
+  "rootResourceIds": [
+    "6a1292b42f0df5e8e1dc7ce0"
+  ],
+  "sourceProjectId": "69affb4a28a587b18e62fc79"
+}

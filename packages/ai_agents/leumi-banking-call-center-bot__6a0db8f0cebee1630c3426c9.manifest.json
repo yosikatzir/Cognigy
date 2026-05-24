@@ -1,0 +1,11 @@
+{
+  "resourceType": "ai-agent",
+  "resourceId": "6a0db8f0cebee1630c3426c9",
+  "resourceName": "Leumi Banking Call Center Bot",
+  "packageId": "6a12b1f6a0707db7a57c666d",
+  "packageName": "ai-agent-leumi-banking-call-center-bot-20260524T080816Z",
+  "rootResourceIds": [
+    "6a0db8f0cebee1630c3426c9"
+  ],
+  "sourceProjectId": "69affb4a28a587b18e62fc79"
+}

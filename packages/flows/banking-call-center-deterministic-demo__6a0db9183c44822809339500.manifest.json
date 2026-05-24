@@ -1,0 +1,11 @@
+{
+  "resourceType": "flow",
+  "resourceId": "6a0db9183c44822809339500",
+  "resourceName": "Banking - Call Center - Deterministic Demo",
+  "packageId": "6a12b22d40888dc42d8f98a8",
+  "packageName": "flow-banking-call-center-deterministi-20260524T080912Z",
+  "rootResourceIds": [
+    "6a0db9183c44822809339500"
+  ],
+  "sourceProjectId": "69affb4a28a587b18e62fc79"
+}

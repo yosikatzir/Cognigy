@@ -1,0 +1,11 @@
+{
+  "resourceType": "flow",
+  "resourceId": "69b001e028a587b18e635355",
+  "resourceName": "Banking - 00 - Main Orchestration",
+  "packageId": "6a12a6ce2df72c791f7f26b1",
+  "packageName": "flow-banking-00-main-orchestration-20260524T072041Z",
+  "rootResourceIds": [
+    "69b001e028a587b18e635355"
+  ],
+  "sourceProjectId": "69affb4a28a587b18e62fc79"
+}

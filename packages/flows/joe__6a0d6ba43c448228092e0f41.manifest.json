@@ -1,0 +1,11 @@
+{
+  "resourceType": "flow",
+  "resourceId": "6a0d6ba43c448228092e0f41",
+  "resourceName": "Joe",
+  "packageId": "6a12b235175d70885a04c804",
+  "packageName": "flow-joe-20260524T080920Z",
+  "rootResourceIds": [
+    "6a0d6ba43c448228092e0f41"
+  ],
+  "sourceProjectId": "69affb4a28a587b18e62fc79"
+}

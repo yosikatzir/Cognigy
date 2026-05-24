@@ -1,0 +1,11 @@
+{
+  "resourceType": "ai-agent",
+  "resourceId": "6a0d2cf0cebee1630c2c3d72",
+  "resourceName": "Joe",
+  "packageId": "6a12b1fc251adca74dcdbc77",
+  "packageName": "ai-agent-joe-20260524T080823Z",
+  "rootResourceIds": [
+    "6a0d2cf0cebee1630c2c3d72"
+  ],
+  "sourceProjectId": "69affb4a28a587b18e62fc79"
+}

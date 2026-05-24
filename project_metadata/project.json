@@ -1,0 +1,15 @@
+{
+  "resourceType": "project_metadata",
+  "projectId": "69affb4a28a587b18e62fc79",
+  "resource": {
+    "_id": "69affb4a28a587b18e62fc79",
+    "name": "Proof of Concept",
+    "color": "orange",
+    "primaryLocaleReference": "69affb4a28a587b18e62fc7b",
+    "handoverConfiguration": {},
+    "createdAt": 1773140810,
+    "createdBy": "69aff9e6dc648ad1f21a381a",
+    "lastChanged": 1779635851,
+    "lastChangedBy": "6a0c4bafae29f677e5a4959f"
+  }
+}

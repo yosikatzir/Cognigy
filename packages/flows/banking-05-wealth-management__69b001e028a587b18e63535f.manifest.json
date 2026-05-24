@@ -1,0 +1,11 @@
+{
+  "resourceType": "flow",
+  "resourceId": "69b001e028a587b18e63535f",
+  "resourceName": "Banking - 05 - Wealth Management",
+  "packageId": "6a12b23d1002573266647f27",
+  "packageName": "flow-banking-05-wealth-management-20260524T080927Z",
+  "rootResourceIds": [
+    "69b001e028a587b18e63535f"
+  ],
+  "sourceProjectId": "69affb4a28a587b18e62fc79"
+}

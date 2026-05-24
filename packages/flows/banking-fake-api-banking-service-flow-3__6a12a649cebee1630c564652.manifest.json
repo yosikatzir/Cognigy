@@ -1,0 +1,11 @@
+{
+  "resourceType": "flow",
+  "resourceId": "6a12a649cebee1630c564652",
+  "resourceName": "Banking - Fake API Banking Service Flow 3",
+  "packageId": "6a12b215459ac019a2face78",
+  "packageName": "flow-banking-fake-api-banking-service-20260524T080848Z",
+  "rootResourceIds": [
+    "6a12a649cebee1630c564652"
+  ],
+  "sourceProjectId": "69affb4a28a587b18e62fc79"
+}

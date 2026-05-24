@@ -1,0 +1,11 @@
+{
+  "resourceType": "endpoint",
+  "resourceId": "6a0d8a782f0df5e8e1b7aefa",
+  "resourceName": "Yosi_Test",
+  "packageId": "6a12a6d6b289229b4d45774a",
+  "packageName": "endpoint-yosi-test-20260524T072049Z",
+  "rootResourceIds": [
+    "6a0d8a782f0df5e8e1b7aefa"
+  ],
+  "sourceProjectId": "69affb4a28a587b18e62fc79"
+}

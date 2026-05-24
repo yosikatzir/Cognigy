@@ -1,0 +1,11 @@
+{
+  "resourceType": "flow",
+  "resourceId": "69b001e028a587b18e63535d",
+  "resourceName": "Banking - 04 - Account Access Issues",
+  "packageId": "6a12b244b666c7062c7f9df0",
+  "packageName": "flow-banking-04-account-access-issues-20260524T080935Z",
+  "rootResourceIds": [
+    "69b001e028a587b18e63535d"
+  ],
+  "sourceProjectId": "69affb4a28a587b18e62fc79"
+}

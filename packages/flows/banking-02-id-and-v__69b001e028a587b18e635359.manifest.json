@@ -1,0 +1,11 @@
+{
+  "resourceType": "flow",
+  "resourceId": "69b001e028a587b18e635359",
+  "resourceName": "Banking - 02 - ID_AND_V",
+  "packageId": "6a12a6c7bb40f450b86d9bf8",
+  "packageName": "flow-banking-02-id-and-v-20260524T072034Z",
+  "rootResourceIds": [
+    "69b001e028a587b18e635359"
+  ],
+  "sourceProjectId": "69affb4a28a587b18e62fc79"
+}
